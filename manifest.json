@@ -1,0 +1,10 @@
+{
+  "name": "HABIT MASTER — Disciplina e Evolução",
+  "short_name": "Habit Master",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d17",
+  "theme_color": "#080d17",
+  "description": "Seu painel pessoal de hábitos e disciplina.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
